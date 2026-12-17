@@ -1,6 +1,6 @@
 # YYYY年 — [その年のテーマ]
 
-[← 前年](./YYYY-1.md) | [総合索引](../index.md) | [翌年 →](./YYYY+1.md)
+[← 前年](/templates/YYYY-1.md) | [総合索引](/index.md) | [翌年 →](/templates/YYYY+1.md)
 
 ## 基本情報
 - **時代区分**: 

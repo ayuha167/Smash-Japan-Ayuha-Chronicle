@@ -1,6 +1,6 @@
 # 更新・インジェストログ（wiki/log.md）
 
-[総合索引](./index.md) | [情報元URL台帳](../raw/urls.md)
+[総合索引](/wiki/index.md) | [情報元URL台帳](/raw/urls.md)
 
 ---
 
