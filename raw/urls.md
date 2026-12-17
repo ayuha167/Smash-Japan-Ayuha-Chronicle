@@ -1,0 +1,16 @@
+# 情報元URL台帳（raw/urls.md）
+
+Wikiに反映した（または今後反映予定の）Web記事・動画・ローカル資料の一次ソース台帳です。
+
+| ID | 取得日 | タイトル / 概要 | URL / パス | 保存先 | ステータス |
+| :--- | :---: | :--- | :--- | :--- | :---: |
+| **SRC-001** | 2026-12-17 | AUTOMATON『スマブラ』EVO参戦までの国内競技シーンを紐解く（第1回 運営編 前編） | https://automaton-media.com/articles/gamer-pick/20170711-50442/ | [SRC-001_automaton_20170711.md](./articles/SRC-001_automaton_20170711.md) | 全52ページ保管・反映済 |
+| **SRC-002** | 2026-12-17 | AUTOMATON『スマブラ』EVO参戦後に急成長を遂げた競技シーンの軌跡（第2回 運営編 後編） | https://automaton-media.com/articles/gamer-pick/20170712-50556/ | [SRC-002_automaton_20170712.md](./articles/SRC-002_automaton_20170712.md) | 全52ページ保管・反映済 |
+| **LOCAL-001** | 2026-12-17 | SHI-G ローカルアーカイブ（2014〜2026年 活動履歴まとめ） | `/Users/ayuhanakamura/Desktop/SHI-G/SHI-G_活動履歴まとめ.md` | ローカル参照 | 全52ページ保管・反映済 |
+| **SRC-003** | 2026-12-17 | Smashlog「大会・イベント」カテゴリ全77記事一覧（2018〜2020） | https://nsdev.work/category/event | [SRC-003_smashlog_events_index.md](./articles/SRC-003_smashlog_events_index.md) | 全52ページ保管・反映済 |
+| **SRC-004** | 2026-12-17 | AUTOMATON『スマブラSP』系人気メディア「Smashlog」が事実上の終了 | https://automaton-media.com/articles/newsjp/20201009-139563/ | [SRC-004_automaton_20201009_smashlog.md](./articles/SRC-004_automaton_20201009_smashlog.md) | 全52ページ保管・反映済 |
+| **SRC-005** | 2026-12-17 | おくまり日記（2006〜2009年オフラインシーン記録・検索確認） | https://okumari.exblog.jp/i2/ | [SRC-005_okumari_diary_summary.md](./articles/SRC-005_okumari_diary_summary.md) | 全181記事反映済（共有ブラウザ経由） |
+| **SRC-006** | 2026-12-17 | 恋心はグリーディー（アユハ著・Apex2013〜2015 / Genesis3〜6旅日記） | https://ayuha167.web.fc2.com/lian_xinhaguridi/sumabura_ying_yu.html | [SRC-006_koigokoro_travel_diaries.md](./articles/SRC-006_koigokoro_travel_diaries.md) | 全52ページ保管・反映済 |
+| **SRC-007** | 2026-12-17 | YouTube「Smash Documentary series」（全17本・日本語文字起こし） | https://www.youtube.com/playlist?list=PLypyFOyToAZ3r-zpPY-5TD7ugO67S3bwQ | [raw/videos/smash_documentary/](./videos/smash_documentary/) | 全17本保管・反映済 |
+| **SRC-008** | 2026-12-17 | SmashWiki: Japan United Smash Festa Round-Robin 3（熱海・連合オフ3 / 2003年3月） | https://www.ssbwiki.com/Tournament:Japan_United_Smash_Festa_Round-Robin_3 | [SRC-008_ssbwiki_rengo_off_3.md](./articles/SRC-008_ssbwiki_rengo_off_3.md) | 反映済 |
+| **SRC-009** | 2026-12-17 | SmashWiki: PGR v1〜v5（Panda Global Rankings / Wii U 世界ランキング） | https://www.ssbwiki.com/PGR_v1 （v1〜v5） | [raw/articles/pgr/](./articles/pgr/) | 全5ページ保管・反映済 |

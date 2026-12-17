@@ -1,0 +1,85 @@
+# 更新・インジェストログ（wiki/log.md）
+
+[総合索引](./index.md) | [情報元URL台帳](../raw/urls.md)
+
+---
+
+## 2026-12-17 — LLM Wiki ハーネス初期構築・初回インジェスト
+- **取り込みソース**:
+  - `SRC-001`: AUTOMATON 運営編 前編（2017-07-11）→ `raw/articles/SRC-001_automaton_20170711.md`
+  - `SRC-002`: AUTOMATON 運営編 後編（2017-07-12）→ `raw/articles/SRC-002_automaton_20170712.md`
+  - `LOCAL-001`: `/Users/ayuhanakamura/Desktop/SHI-G/` ローカルアーカイブ（2014〜2026年）
+- **構築内容**:
+  - ハーネス定義（`SCHEMA.md`）、テンプレート4種（`templates/`）、URL台帳（`raw/urls.md`）を整備。
+  - 編年体：`wiki/years/1999.md` 〜 `2026.md`（全28年・年次→月次構造）を作成。
+  - 紀伝体：`wiki/people/`（11名）、`wiki/events/`（7大会）、`wiki/orgs/`（2組織）を作成し、編年体と相互リンク。
+  - 総合索引 `wiki/index.md` を生成。
+
+## 2026-12-17 — Smashlog・おくまり日記・恋心はグリーディー旅日記のインジェスト
+- **取り込みソース**:
+  - `SRC-003`: Smashlog「大会・イベント」全77記事一覧（2018〜2020）→ `raw/articles/SRC-003_smashlog_events_index.md`
+  - `SRC-004`: AUTOMATON「Smashlog事実上の終了」（2020-10-09）→ `raw/articles/SRC-004_automaton_20201009_smashlog.md`
+  - `SRC-005`: おくまり日記（2006〜2009年オフライン記録・検索確認、直接HTTPは403制限）→ `raw/articles/SRC-005_okumari_diary_summary.md`
+  - `SRC-006`: 恋心はグリーディー（アユハ著・Apex2013〜2015 / Genesis3〜6旅日記）→ `raw/articles/SRC-006_koigokoro_travel_diaries.md`
+- **更新・新規作成**:
+  - 編年体更新：`wiki/years/2008.md`, `2013.md`, `2018.md`, `2019.md`, `2020.md`
+  - 紀伝体新規：`wiki/orgs/Smashlog.md`, `wiki/events/闘龍門.md`, `wiki/events/西武撃.md`, `wiki/events/VOYAGE.md`
+  - 索引更新：`wiki/index.md`, `raw/urls.md`
+
+## 2026-12-17 — 恋心はグリーディー全52ページ・おくマリ日記全181記事・スマコム/JackGarden反映
+- **恋心はグリーディー**: Apex2013〜2015 / Genesis3〜6 の全7シリーズ・計52ページ（約840KB）の全文を `raw/articles/diaries/` に保管し、該当する年次ページ（2013〜2019）へ紐付け。
+- **おくマリ日記**: 共有ブラウザ経由で「スマブラ」カテゴリ全10ページ・181記事（2006〜2009年）を取得し `raw/articles/SRC-005_okumari_diary_summary.md` に保管。`wiki/years/2006.md` 〜 `2009.md` へ反映。
+- **紀伝体新規作成**: `wiki/events/関西ランキングバトル_ケツバト.md`, `wiki/orgs/スマコム.md`, `wiki/orgs/JackGarden.md`。
+- **索引更新**: `wiki/index.md`, `raw/urls.md`。
+
+## 2026-12-17 — YouTube「Smash Documentary series」（全17本）文字起こし・インジェスト
+- **取り込みソース**:
+  - `SRC-007`: YouTubeプレイリスト「Smash Documentary series」（Ep1〜Ep17、全17本・計約75,000文字の日本語文字起こし）→ `raw/videos/smash_documentary/`
+- **更新・新規作成**:
+  - 編年体更新：`wiki/years/2008.md`, `2011.md`, `2014.md`, `2017.md`, `2018.md`, `2019.md`, `2020.md`, `2021.md`, `2022.md`, `2023.md`
+  - 紀伝体新規：`wiki/events/篝火.md`, `wiki/events/タミスマ_スマメイト.md`, `wiki/people/ザクレイ.md`, `wiki/people/しゅーとん.md`, `wiki/people/あcola.md`, `wiki/people/らない.md`
+  - 索引更新：`wiki/index.md`, `raw/urls.md`
+
+## 2026-12-17 — 連合オフ3（2003年3月・熱海）SmashWiki結果のインジェスト
+- **取り込みソース**: `SRC-008`（SmashWiki: Japan United Smash Festa Round-Robin 3）→ `raw/articles/SRC-008_ssbwiki_rengo_off_3.md`
+- **更新・新規作成**:
+  - 編年体更新：`wiki/years/2003.md`（3月28〜31日 連合オフ3）
+  - 紀伝体新規：`wiki/events/連合オフ.md`, `wiki/people/Captain_Jack.md`, `wiki/people/9B.md`, `wiki/people/まさし.md`, `wiki/people/アニキ.md`
+  - 索引更新：`wiki/index.md`, `raw/urls.md`
+
+## 2026-12-17 — PGR v1〜v5（Panda Global Rankings）のインジェスト
+- **取り込みソース**: `SRC-009`（SmashWiki: PGR v1〜v5 全5ページ）→ `raw/articles/pgr/`
+- **更新・新規作成**:
+  - 紀伝体新規：`wiki/orgs/PGR.md`（算出手法・TTS変遷・運営/パネリスト・日本シーンとの関わり）
+  - 編年体更新：`wiki/years/2016.md`, `2017.md`, `2018.md`
+  - 索引更新：`wiki/index.md`, `raw/urls.md`
+
+## 2026-12-17 — アユハの記憶・追補による歴史詳細の加筆
+- **更新・新規作成**:
+  - ハーネス更新：`SCHEMA.md`（ゲーム内テクニック用語の除外ルール・出典非公開記憶の扱い）
+  - 紀伝体新規：`wiki/events/ヌマブラ.md`, `wiki/events/スマバト.md`
+  - 編年体加筆：`wiki/years/2005.md`, `2007.md`, `2008.md`, `2009.md`, `2010.md`, `2011.md`, `2012.md`, `2013.md`, `2014.md`
+  - 索引更新：`wiki/index.md`
+
+## 2026-12-17 — アユハの記憶・追補によるSP期コミュニティ史の加筆
+- **更新**: `wiki/years/2019.md`（ピチューショック）、`2020.md`（宅オン文化）、`2021.md`（3スト5分ルール論争）、`2022.md`（フランス部屋 / French Dimension）
+
+## 2026-12-17 — アユハの記憶・追補による文化・サイト・派閥・対策エピソードの大幅拡充
+- **ハーネス更新**: `SCHEMA.md`（「ゲーム内テクニック」以外の地域習慣・派閥・キャラ窓・サイト・対策エピソード等を幅広く収録する方針を明文化）
+- **紀伝体新規**: `wiki/orgs/スマブラーズガーデン.md`, `wiki/orgs/キャラ窓と派閥.md`, `wiki/orgs/コミュニティ文化と習慣.md`
+- **紀伝体・編年体更新**: `JackGarden.md`（シークレットオーダー語源）, `スマコム.md`（2014年第二スマコム閉鎖とTwitter進出）, `タミスマ_スマメイト.md`, `及川名人.md`, `9B.md`, `アユハ.md`, `2014.md`, `2026.md`
+- **索引更新**: `wiki/index.md`
+
+## 2026-12-18 — 系譜方針の明文化・黎明期文化とシリーズ代表用語の拡充（記憶・追補）
+- **ハーネス・入口更新**: `SCHEMA.md`, `README.md`, `wiki/index.md`（X→for→SP系譜中心・DX/64分岐の明記、年代逆算配置、シリーズ代表用語の例外収録ルール）
+- **紀伝体新規**: `wiki/orgs/シリーズ代表用語.md`（及川コン、後隙・前隙、絶、絶空、ベクトル変更、Wombo Combo）
+- **紀伝体拡充**: `wiki/orgs/スマブラーズガーデン.md`（知のXMS・技のSBG・頂・スマブラ部・肉斬骨断）、`wiki/orgs/コミュニティ文化と習慣.md`（A/Bクラス、対面式、ホントの最終決戦、紳士プレイ、ジェントルメン、クズる、人間テトリス、本名総当たり、ミラースマブラ、ドンキーアドベンチャー、作業、ふむふむなるほどです、まぁまぁじゃない？、投げ連するなとは言いませんよ等）
+- **編年体更新**: `wiki/years/1999.md`, `2001.md`, `2002.md`
+
+## 2026-12-18 — スマブラX期（2008〜2013年頃）のオンライン・ニコニコ文化・鶯谷勢・パペピア・ヌマブラ関連の拡充（記憶・追補）
+- **紀伝体新規**: `wiki/orgs/鶯谷勢.md`, `wiki/orgs/スマブラX期のオンラインとニコニコ文化.md`, `wiki/people/パペピア.md`
+- **紀伝体・編年体拡充**: `wiki/events/ヌマブラ.md`, `wiki/orgs/コミュニティ文化と習慣.md`, `wiki/years/2008.md`
+- **索引更新**: `wiki/index.md`
+
+## 2026-12-18 — パペピア氏のプロフィール・功績（あばだんご・うめき両氏の勧誘）を追記
+- **更新**: `wiki/people/パペピア.md`, `wiki/people/あばだんご.md`, `wiki/people/うめき.md`

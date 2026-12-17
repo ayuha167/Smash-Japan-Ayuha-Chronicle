@@ -1,0 +1,6 @@
+.DS_Store
+
+# 著作権保護のため、他者記事・動画文字起こしの原文スナップショットはローカル保管のみとする
+raw/articles/
+raw/videos/
+raw/notes/
