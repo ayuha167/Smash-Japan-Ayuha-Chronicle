@@ -25,6 +25,7 @@
   - [EVO](/wiki/events/EVO.md)
   - [Genesis](/wiki/events/Genesis.md)
   - [Jack Garden Tournament](/wiki/events/Jack_Garden_Tournament.md)
+  - [SRBT](/wiki/events/SRBT.md)
   - [Sun Rise Tournament](/wiki/events/Sun_Rise_Tournament.md)
   - [VOYAGE](/wiki/events/VOYAGE.md)
   - [ウメブラ](/wiki/events/ウメブラ.md)
@@ -56,6 +57,7 @@
   - [エル](/wiki/people/エル.md)
   - [ザクレイ](/wiki/people/ザクレイ.md)
   - [パペピア](/wiki/people/パペピア.md)
+  - [勘左衛門](/wiki/people/勘左衛門.md)
   - [及川名人](/wiki/people/及川名人.md)
   - [古森霧](/wiki/people/古森霧.md)
 

@@ -90,3 +90,8 @@
   - 紀伝体新規：`wiki/orgs/宅オフの系譜.md`（ルート宅・麺屋こうじ、ボリ宅、たまにゃそ宅、あいば・からあげ宅、SINナナキ宅、IKKI宅、9B宅等）
   - 紀伝体・編年体更新：`wiki/events/ヌマブラ.md`（全開催履歴）、`wiki/years/2012.md`, `2023.md`
   - 索引・サイドバー更新：`wiki/index.md`, `_sidebar.md`, `raw/urls.md`
+
+## 2026-12-18 — SRBT（活躍プレイヤー・試合動画URL）・勘左衛門・2010〜2011年大会事件史の詳述
+- **紀伝体新規**: `wiki/events/SRBT.md`（SRBT[0-1]〜[1-5]の結果・活躍プレイヤー・YouTube動画URL一覧）、`wiki/people/勘左衛門.md`（敏腕大会スタッフとしての歩み・大会歴コメント欄含む）
+- **編年体更新**: `wiki/years/2010.md`, `2011.md`
+- **索引・サイドバー更新**: `wiki/index.md`, `_sidebar.md`
