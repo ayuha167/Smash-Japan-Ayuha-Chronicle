@@ -11,16 +11,15 @@
   - [スマブラX期のオンライン・ニコニコ文化](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)
   - [大会運営ツール・進行形式・ルールの変遷](/wiki/culture/大会運営ツールとルール変遷.md)
   - [宅オフの系譜](/wiki/culture/宅オフの系譜.md)
-  - [鶯谷勢](/wiki/culture/鶯谷勢.md)
 
 - 組織・メディア・サイト
   - [JackGarden](/wiki/orgs/JackGarden.md)
   - [PGR](/wiki/orgs/PGR.md)
-  - [SHI-G](/wiki/orgs/SHI-G.md)
   - [Smashlog](/wiki/orgs/Smashlog.md)
   - [スマコム](/wiki/orgs/スマコム.md)
   - [黎明期の攻略・動画サイト](/wiki/orgs/スマブラーズガーデン.md)
   - [一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)
+  - [配信クルー](/wiki/orgs/配信クルー.md)
 
 - 大会・イベント
   - [64マリオスタジアム](/wiki/events/64マリオスタジアム.md)

@@ -97,11 +97,11 @@
 ## 4. 紀伝体：組織・メディア・サイト（orgs/）
 - [JackGarden（ジャックガーデン）](/wiki/orgs/JackGarden.md)
 - [PGR（Panda Global Rankings）v1〜v5](/wiki/orgs/PGR.md)
-- [SHI-G](/wiki/orgs/SHI-G.md)
 - [Smashlog（スマッシュログ）](/wiki/orgs/Smashlog.md)
 - [スマコム（旧スマコム・新スマコム）](/wiki/orgs/スマコム.md)
 - [黎明期の攻略・動画サイト（XMS / SBG / 頂 / スマブラ部）](/wiki/orgs/スマブラーズガーデン.md)
 - [一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)
+- [配信クルー（SHIG ほか）](/wiki/orgs/配信クルー.md)
 
 ---
 
@@ -112,4 +112,3 @@
 - [スマブラX期のオンライン・ニコニコ文化（2008〜2013年頃）](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)
 - [大会運営ツール・進行形式・ルールの変遷](/wiki/culture/大会運営ツールとルール変遷.md)
 - [宅オフの系譜（具体的な宅オフ・メンバー・文化）](/wiki/culture/宅オフの系譜.md)
-- [鶯谷勢（うぐいすだにぜい）](/wiki/culture/鶯谷勢.md)

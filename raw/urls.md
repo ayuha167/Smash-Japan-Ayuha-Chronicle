@@ -18,3 +18,6 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-011** | 2026-12-18 | ウメブラ公式ブログ（piosuma.blog.jp）過去190記事・参加者数/会場推移 | https://piosuma.blog.jp/ | ローカル参照 | 反映済 |
 | **SRC-012** | 2026-12-18 | 新ナナキ宅オフ（SINナナキ宅〜新ナナキ宅の概要・ルール・全385回募集記録） | http://blog.livedoor.jp/nanakix/archives/5102647.html | ローカル参照 | 反映済 |
 | **SRC-013** | 2026-12-18 | にえとのブログ「気合で何とかなる」（にえとのあかぶち宅・スマ宿オフルール・大会レポ全37記事） | http://blog.livedoor.jp/nietonotkr/archives/2015-04.html | ローカル参照 | 反映済 |
+| **SRC-014** | 2026-12-18 | SHIG向け 大会実況マニュアル（Est. 2015年2月 / 2019年5月更新・公式用語導入） | https://docs.google.com/document/d/1rJZ-hgk6_QGruucSgB0eGU51iDsw9C3YxuaTtypY990/edit | ローカル参照 | 反映済 |
+| **SRC-015** | 2026-12-18 | だりもこ（Darimoko）大会写真アーカイブ（2018年〜・カメラ文化の始まり） | https://darimoko.smugmug.com/ | 外部リンク（直接取得403制限） | 反映済 |
+| **SRC-016** | 2026-12-18 | アユハブログ「恋心は超グリーディ」主要4論考（勝者側決勝・JM2019意義・2019参加者限界の壁・2026スマブラ勢とコミュニティ力） | https://ayuha167.github.io/blog/2026/05/23/ （ほか3記事） | ローカル参照 | 反映済 |

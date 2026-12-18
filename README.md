@@ -7,7 +7,7 @@
 
 ## このWikiはどんな場所？
 
-このWikiは、**スマブラ勢（スマブラの消費者・ユーザー層）の文化**を、大会運営・配信クルー（[SHI-G](/wiki/orgs/SHI-G.md)）・法人運営（[一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)）に長年携わってきた **アユハ（中村鮎葉 / [@ayuha167](https://twitter.com/ayuha167)）** が可能な限りまとめた情報群です。
+このWikiは**スマブラ勢（スマブラの消費者・ユーザー層）の文化**を、大会運営（[SRBT](/wiki/events/SRBT.md)・[SRT](/wiki/events/Sun_Rise_Tournament.md)・[ウメブラ](/wiki/events/ウメブラ.md)）・配信クルー（[SHIG](/wiki/orgs/配信クルー.md)）に長年携わってきた **アユハ（中村鮎葉 / [@ayuha167](https://twitter.com/ayuha167)）** が可能な限りまとめた情報群です。
 
 - **AIを活用した編纂**: 本Wikiは AI の力を借りて作成・整頓・継続保守（LLM Wiki方式）しています。
 - **本Wikiのスタンスと利用について**: 歴史の「正統性」を主張するものではありませんが、過去の出来事や文化について全く情報に糸口がない新世代の方々の参考になれば幸いです。**本Wikiの情報を活用いただいたり、AIで学習いただいたり、引用や画面写し（スクリーンショット等）をしていただくことはすべて問題ありません。**
@@ -27,7 +27,7 @@
 - **[1999年](/wiki/years/1999.md)** — 初代64発売、『64マリオスタジアム』と及川名人、宅オフの萌芽
 - **[2001年](/wiki/years/2001.md)〜[2005年](/wiki/years/2005.md)** — DX期、熱海「[連合オフ](/wiki/events/連合オフ.md)」、[知のXMS・技のSBG](/wiki/orgs/スマブラーズガーデン.md)、Ken初来日「[Jack Garden Tournament](/wiki/events/Jack_Garden_Tournament.md)」
 - **[2008年](/wiki/years/2008.md)〜[2012年](/wiki/years/2012.md)** — 『スマブラX』とオンライン対戦、[スマコム](/wiki/orgs/スマコム.md)、[ヌマブラ](/wiki/events/ヌマブラ.md)、[ケツバト](/wiki/events/関西ランキングバトル_ケツバト.md)、[Apex](/wiki/events/Apex.md) 2010〜2012、[SRT](/wiki/events/Sun_Rise_Tournament.md)
-- **[2014年](/wiki/years/2014.md)〜[2017年](/wiki/years/2017.md)** — [SHI-G](/wiki/orgs/SHI-G.md)設立、[ウメブラ](/wiki/events/ウメブラ.md)開始、第二スマコム閉鎖→Twitter進出、[PGR](/wiki/orgs/PGR.md)世界ランク誕生、ウメブラJapan Major 2017
+- **[2014年](/wiki/years/2014.md)〜[2017年](/wiki/years/2017.md)** — [SHIG](/wiki/orgs/配信クルー.md)設立、[ウメブラ](/wiki/events/ウメブラ.md)開始、第二スマコム閉鎖→Twitter進出、[PGR](/wiki/orgs/PGR.md)世界ランク誕生、ウメブラJapan Major 2017
 - **[2018年](/wiki/years/2018.md)〜[2020年](/wiki/years/2020.md)** — 『スマブラSP』開幕、[Smashlog](/wiki/orgs/Smashlog.md)、[令和トーナメント](/wiki/orgs/令和トーナメント.md)設立、コロナ禍と[篝火](/wiki/events/篝火.md)誕生
 - **[2022年](/wiki/years/2022.md)〜[2026年](/wiki/years/2026.md)** — ウメブラ復活・10周年、あcola世界1位、篝火#10、任天堂個別許諾体制、SP13
 
@@ -35,7 +35,8 @@
 - **[Wiki 総合索引（全ページ一覧）](/wiki/index.md)**
 - **[地域習慣・大会文化・宅オフ文化・名物企画](/wiki/culture/コミュニティ文化と習慣.md)**
 - **[スマブラX期のオンライン・ニコニコ文化](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)**
-- **[キャラ窓・動画窓・コミュニティ内派閥](/wiki/culture/キャラ窓と派閥.md)** / **[鶯谷勢](/wiki/culture/鶯谷勢.md)**
+- **[宅オフの系譜・宅オフ文化](/wiki/culture/宅オフの系譜.md)**（ルート宅・SINナナキ宅・にえとの宅・鶯谷勢 ほか）
+- **[キャラ窓・動画窓・コミュニティ内派閥](/wiki/culture/キャラ窓と派閥.md)**
 - **[スマブラシリーズ代表用語（例外収録）](/wiki/culture/シリーズ代表用語.md)**
 
 ---
