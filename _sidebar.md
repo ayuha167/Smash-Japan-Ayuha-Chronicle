@@ -29,6 +29,7 @@
   - [Sun Rise Tournament](/wiki/events/Sun_Rise_Tournament.md)
   - [VOYAGE](/wiki/events/VOYAGE.md)
   - [ウメブラ](/wiki/events/ウメブラ.md)
+  - [カリスマ](/wiki/events/カリスマ.md)
   - [スマバト](/wiki/events/スマバト.md)
   - [タミスマ・スマメイト](/wiki/events/タミスマ_スマメイト.md)
   - [ヌマブラ・プレヌマ](/wiki/events/ヌマブラ.md)

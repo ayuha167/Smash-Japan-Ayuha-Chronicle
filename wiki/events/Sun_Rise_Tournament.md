@@ -12,3 +12,11 @@
 
 ## 出典・ソース
 - `SRC-001`, `SRC-002`
+
+## SRT直前〜本番・事後の詳細（`SRC-010`）
+- **海外勢来日と通訳**: 2012年8月のSRTに向けてMew2King、Vinnieらが来日。直前の第15回スマバトX（8月5日）の時点で通訳の[アユハ](/wiki/people/アユハ.md)＆ケイが引っ張りだことなった。
+- **SRT 動画プレイリスト**:
+  - https://www.youtube.com/playlist?list=PL67595C2EFFFBF40A
+  - https://www.youtube.com/playlist?list=PL7BDC3CCB418C9311
+  - https://www.youtube.com/playlist?list=PLCB4C6F7697BB83AE
+- **海外でのメタナイト禁止議論（2012年8月）**: SRT終了後、海外フォーラム「Smashboards」のSRT結果スレッドの半分が**メタナイト禁止の是非**を巡る議論に発展。海外では幾度となく繰り返されてきた議論であった一方、日本では「始まってすらいない／終わった議論」という温度差があった。

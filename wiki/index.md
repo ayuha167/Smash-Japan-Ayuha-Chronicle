@@ -73,6 +73,7 @@
 - [Sun Rise Tournament（SRT）](/wiki/events/Sun_Rise_Tournament.md)
 - [VOYAGE](/wiki/events/VOYAGE.md)
 - [ウメブラ（Umebura）](/wiki/events/ウメブラ.md)
+- [カリスマ（Karisuma）](/wiki/events/カリスマ.md)
 - [スマバト（Sumabato）](/wiki/events/スマバト.md)
 - [タミスマ・スマメイト](/wiki/events/タミスマ_スマメイト.md)
 - [ヌマブラ・プレヌマ](/wiki/events/ヌマブラ.md)
