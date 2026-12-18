@@ -179,3 +179,18 @@
 
 ## 2026-12-18 — モバゲータウンのスマブラサークル・スマコムイントネーション・README謝辞追記
 - **更新**: `wiki/culture/スマブラX期のオンラインとニコニコ文化.md`, `wiki/orgs/スマコム.md`, `README.md`
+
+## 2026-12-19 — SHIGチャンネル（@SHIGaming）人気動画上位60本の傾向を大会・年次・プレイヤー各ページへ反映
+- **更新**: `wiki/orgs/配信クルー.md`, `wiki/events/ウメブラ.md`, `wiki/events/スマバト.md`, `wiki/years/2018.md`, `wiki/years/2019.md`, `wiki/people/ザクレイ.md`, `wiki/people/あばだんご.md`, `wiki/people/しゅーとん.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — numaburamovieチャンネル（全440本）の収録大会内訳・アーカイブ情報を反映
+- **更新**: `wiki/orgs/配信クルー.md`, `wiki/events/ヌマブラ.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — numaburamovie管理者（勘左衛門氏）追記＆東日本大震災中止大会をSRTへ修正
+- **更新**: `wiki/orgs/配信クルー.md`, `wiki/events/ヌマブラ.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — numaburamovie主要動画URL紐付け（M2K崖下往復反則・RAIN vs 9B転倒決着・2012 SRT告知PV・分割UP背景等）
+- **更新**: `wiki/events/Sun_Rise_Tournament.md`, `wiki/orgs/配信クルー.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — SRT Rehearsal（2010年冬）とSRT本番（2011年3月予定→2012年8月）の分離・PV/GF動画・ヌマブラ手撮りチャンネル追記
+- **更新**: `wiki/events/Sun_Rise_Tournament.md`, `wiki/events/ヌマブラ.md`（※GitHub未プッシュ・待機中）
