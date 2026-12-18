@@ -72,6 +72,7 @@
 ## 3. 紀伝体：人物（people/）
 - [9B（九尾 / Kyubi）](/wiki/people/9B.md)
 - [Captain Jack（キャプテンジャック）](/wiki/people/Captain_Jack.md)
+- [IKKI](/wiki/people/IKKI.md)
 - [KEN](/wiki/people/KEN.md)
 - [Rain](/wiki/people/Rain.md)
 - [aMSa](/wiki/people/aMSa.md)
@@ -87,6 +88,7 @@
 - [アユハ（中村鮎葉 / @ayuha167）](/wiki/people/アユハ.md)
 - [エル](/wiki/people/エル.md)
 - [ザクレイ（Zackray）](/wiki/people/ザクレイ.md)
+- [ナナキ](/wiki/people/ナナキ.md)
 - [パペピア](/wiki/people/パペピア.md)
 - [勘左衛門](/wiki/people/勘左衛門.md)
 - [及川名人（及川浩一）](/wiki/people/及川名人.md)

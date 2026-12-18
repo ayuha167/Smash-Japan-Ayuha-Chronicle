@@ -194,3 +194,7 @@
 
 ## 2026-12-19 — SRT Rehearsal（2010年冬）とSRT本番（2011年3月予定→2012年8月）の分離・PV/GF動画・ヌマブラ手撮りチャンネル追記
 - **更新**: `wiki/events/Sun_Rise_Tournament.md`, `wiki/events/ヌマブラ.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — 人物ページ2件新設（IKKI・ナナキ）＆各ページからの相互リンク追加
+- **新規作成**: `wiki/people/IKKI.md`, `wiki/people/ナナキ.md`
+- **更新**: `_sidebar.md`, `wiki/index.md`, `wiki/events/ウメブラ.md`, `wiki/events/連合オフ.md`, `wiki/orgs/スマコム.md`（※GitHub未プッシュ・待機中）

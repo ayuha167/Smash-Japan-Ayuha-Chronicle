@@ -48,6 +48,7 @@
 - 人物
   - [9B](/wiki/people/9B.md)
   - [Captain Jack](/wiki/people/Captain_Jack.md)
+  - [IKKI](/wiki/people/IKKI.md)
   - [KEN](/wiki/people/KEN.md)
   - [Rain](/wiki/people/Rain.md)
   - [aMSa](/wiki/people/aMSa.md)
@@ -63,6 +64,7 @@
   - [アユハ](/wiki/people/アユハ.md)
   - [エル](/wiki/people/エル.md)
   - [ザクレイ](/wiki/people/ザクレイ.md)
+  - [ナナキ](/wiki/people/ナナキ.md)
   - [パペピア](/wiki/people/パペピア.md)
   - [勘左衛門](/wiki/people/勘左衛門.md)
   - [及川名人](/wiki/people/及川名人.md)
