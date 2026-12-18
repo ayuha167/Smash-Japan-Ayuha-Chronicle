@@ -163,3 +163,6 @@
 
 ## 2026-12-18 — スマ納め（Smash Awesome!）＆平日大会の系譜（SUMABATO×CYCLOPS・闘龍門・スマパ！）を追記
 - **更新**: `wiki/culture/コミュニティ文化と習慣.md`, `wiki/culture/宅オフの系譜.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-18 — 日本の社会情勢にSkype/LINE/Discord・JeSU発足（会場確保の変化）・日本eスポーツアワードを追記
+- **更新**: `wiki/culture/日本の社会情勢とスマブラ史.md`（※GitHub未プッシュ・待機中）
