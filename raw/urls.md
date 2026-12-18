@@ -17,3 +17,4 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-010** | 2026-12-18 | 勘左衛門の戯事録「スマブラ」カテゴリ（全319記事：宅オフ・大会歴・2008〜2023年記録） | http://blog.livedoor.jp/k_zaemon/archives/cat_120665.html | ローカル参照 | 反映済 |
 | **SRC-011** | 2026-12-18 | ウメブラ公式ブログ（piosuma.blog.jp）過去190記事・参加者数/会場推移 | https://piosuma.blog.jp/ | ローカル参照 | 反映済 |
 | **SRC-012** | 2026-12-18 | 新ナナキ宅オフ（SINナナキ宅〜新ナナキ宅の概要・ルール・全385回募集記録） | http://blog.livedoor.jp/nanakix/archives/5102647.html | ローカル参照 | 反映済 |
+| **SRC-013** | 2026-12-18 | にえとのブログ「気合で何とかなる」（にえとのあかぶち宅・スマ宿オフルール・大会レポ全37記事） | http://blog.livedoor.jp/nietonotkr/archives/2015-04.html | ローカル参照 | 反映済 |
