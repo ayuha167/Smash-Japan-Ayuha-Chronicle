@@ -105,3 +105,8 @@
 - **紀伝体新規**: `wiki/events/闘会議_EVOJapan.md`, `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`
 - **紀伝体・編年体拡充**: `ウメブラ.md`（第23回ビデオカメラ・ミキサー導入）, `宅オフの系譜.md`（SINナナキ宅詳細）, `2016.md`（eSR事件とスタッフ陣への打撃）
 - **索引・サイドバー更新**: `wiki/index.md`, `_sidebar.md`
+
+## 2026-12-18 — 大会運営ツール（Challonge→smash.gg→start.gg）・スイスドロー・EVO 2015カスタム技経緯の記録
+- **紀伝体新規**: `wiki/orgs/大会運営ツールとルール変遷.md`
+- **紀伝体・編年体更新**: `wiki/events/EVO.md`, `wiki/years/2015.md`
+- **索引・サイドバー更新**: `wiki/index.md`, `_sidebar.md`
