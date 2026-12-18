@@ -33,10 +33,12 @@
   - [スマバト](/wiki/events/スマバト.md)
   - [タミスマ・スマメイト](/wiki/events/タミスマ_スマメイト.md)
   - [ヌマブラ・プレヌマ](/wiki/events/ヌマブラ.md)
+  - [地方大会の躍進](/wiki/events/地方大会_修羅ブラ_ヒロスマ.md)
   - [篝火](/wiki/events/篝火.md)
   - [西武撃](/wiki/events/西武撃.md)
   - [連合オフ](/wiki/events/連合オフ.md)
   - [関西ランキングバトル](/wiki/events/関西ランキングバトル_ケツバト.md)
+  - [闘会議・超会議・EVO Japan](/wiki/events/闘会議_EVOJapan.md)
   - [闘龍門 / 闘龍門 極](/wiki/events/闘龍門.md)
 
 - 人物
