@@ -150,3 +150,16 @@
 
 ## 2026-12-18 — 配信クルー4団体（VGBC/無明遊者/ぷらずま/Westerlies Gaming）＆ban-steve「多数決は危険です」・おやすみマクロ追記
 - **更新**: `wiki/orgs/配信クルー.md`（VGBC/VGBC Japan、無明遊者、ぷらずま、Westerlies Gaming追記）, `wiki/culture/コミュニティ文化と習慣.md`（ban-steveと「多数決は危険です」、おやすみマクロ追記）（※GitHub未プッシュ・待機中）
+
+## 2026-12-18 — MindSeek/AuraSphere除外・EVO Japan 2020詳細・篝火（経緯・歴代優勝者・影響）大幅拡充
+- **更新**: `wiki/years/2020.md`, `wiki/index.md`, `wiki/people/アユハ.md`（MindSeek/AuraSphere削除、EVO Japan 2020追記）, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/篝火.md`（創設経緯・運営体制・歴代優勝者#1〜#16・シーンへの影響）（※GitHub未プッシュ・待機中）
+
+## 2026-12-18 — 独立ページ2件新設（日本のランキングとシード／日本の社会情勢とスマブラ史）
+- **新規作成**: `wiki/culture/日本のランキングとシード.md`（PGR/PGRU/UltRank/LumiRank・JPR/JJPR/SPSP・シード・キャラランク史）, `wiki/culture/日本の社会情勢とスマブラ史.md`（1999〜2023年のインフラ・SNS・eスポーツ・コロナ禍の変遷）
+- **索引・サイドバー更新**: `_sidebar.md`, `wiki/index.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-18 — スマサー文化（スマサー合宿・スマサーリーグ）＆2020年以降の「宅オフ→平日大会・スマサー」役割移行を追記
+- **更新**: `wiki/culture/コミュニティ文化と習慣.md`, `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-18 — スマ納め（Smash Awesome!）＆平日大会の系譜（SUMABATO×CYCLOPS・闘龍門・スマパ！）を追記
+- **更新**: `wiki/culture/コミュニティ文化と習慣.md`, `wiki/culture/宅オフの系譜.md`（※GitHub未プッシュ・待機中）

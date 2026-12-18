@@ -11,6 +11,8 @@
   - [スマブラX期のオンライン・ニコニコ文化](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)
   - [大会運営ツール・進行形式・ルールの変遷](/wiki/culture/大会運営ツールとルール変遷.md)
   - [宅オフの系譜](/wiki/culture/宅オフの系譜.md)
+  - [日本のランキング・シード・キャラランク史](/wiki/culture/日本のランキングとシード.md)
+  - [日本の社会情勢とスマブラ史](/wiki/culture/日本の社会情勢とスマブラ史.md)
 
 - 組織・メディア・サイト
   - [JackGarden](/wiki/orgs/JackGarden.md)
