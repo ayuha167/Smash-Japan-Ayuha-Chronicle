@@ -110,3 +110,7 @@
 - **紀伝体新規**: `wiki/orgs/大会運営ツールとルール変遷.md`
 - **紀伝体・編年体更新**: `wiki/events/EVO.md`, `wiki/years/2015.md`
 - **索引・サイドバー更新**: `wiki/index.md`, `_sidebar.md`
+
+## 2026-12-18 — piosuma.blog.jp全190記事（ウメブラ歴代参加者数・会場推移）・第13回ウメブラ・GL2460HM購入記録の反映
+- **取り込みソース**: `SRC-011`（piosuma.blog.jp 過去190記事）, `SRC-010`（p=15）
+- **更新**: `wiki/events/ウメブラ.md`（歴代参加者数・会場推移表）, `wiki/years/2014.md`（GL2460HM 20台購入）, `wiki/years/2015.md`（第13回ウメブラ）, `raw/urls.md`

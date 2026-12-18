@@ -15,3 +15,4 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-008** | 2026-12-17 | SmashWiki: Japan United Smash Festa Round-Robin 3（熱海・連合オフ3 / 2003年3月） | https://www.ssbwiki.com/Tournament:Japan_United_Smash_Festa_Round-Robin_3 | [SRC-008_ssbwiki_rengo_off_3.md](/raw/articles/SRC-008_ssbwiki_rengo_off_3.md) | 反映済 |
 | **SRC-009** | 2026-12-17 | SmashWiki: PGR v1〜v5（Panda Global Rankings / Wii U 世界ランキング） | https://www.ssbwiki.com/PGR_v1 （v1〜v5） | [raw/articles/pgr/](/raw/articles/pgr) | 全5ページ保管・反映済 |
 | **SRC-010** | 2026-12-18 | 勘左衛門の戯事録「スマブラ」カテゴリ（全319記事：宅オフ・大会歴・2008〜2023年記録） | http://blog.livedoor.jp/k_zaemon/archives/cat_120665.html | ローカル参照 | 反映済 |
+| **SRC-011** | 2026-12-18 | ウメブラ公式ブログ（piosuma.blog.jp）過去190記事・参加者数/会場推移 | https://piosuma.blog.jp/ | ローカル参照 | 反映済 |
