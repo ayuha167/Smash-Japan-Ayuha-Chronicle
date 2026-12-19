@@ -205,3 +205,6 @@
 ## 2026-12-19 — IKKI氏ウェブアーカイブ掘り起こし史料（2002〜2010年・全6シート）を反映
 - **取り込みソース**: `SRC-018`（スマブラ史料_大会・オフ会全履歴 2002〜2010年）
 - **更新**: `raw/urls.md`, `wiki/people/IKKI.md`, `wiki/events/関西ランキングバトル_ケツバト.md`, `wiki/culture/宅オフの系譜.md`, `wiki/years/2002.md`, `2004.md`, `2005.md`, `2006.md`, `2007.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — README謝辞にIKKIさん・IKKIさんグループ追記＆SRC-018最新更新差分を反映
+- **更新**: `README.md`, `wiki/events/関西ランキングバトル_ケツバト.md`, `raw/urls.md`（※GitHub未プッシュ・待機中）
