@@ -50,7 +50,7 @@
   - [Captain Jack](/wiki/people/Captain_Jack.md)
   - [IKKI](/wiki/people/IKKI.md)
   - [KEN](/wiki/people/KEN.md)
-  - [Rain](/wiki/people/Rain.md)
+  - [RAIN](/wiki/people/Rain.md)
   - [aMSa](/wiki/people/aMSa.md)
   - [あcola](/wiki/people/あcola.md)
   - [あばだんご](/wiki/people/あばだんご.md)

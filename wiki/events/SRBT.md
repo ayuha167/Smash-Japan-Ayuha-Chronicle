@@ -1,4 +1,4 @@
-# SRBT（Sun Rise Brawl Tournament）
+# SRBT（Smash Ranking Battle Tokyo）
 
 [総合索引](/wiki/index.md)
 

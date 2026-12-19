@@ -198,3 +198,10 @@
 ## 2026-12-19 — 人物ページ2件新設（IKKI・ナナキ）＆各ページからの相互リンク追加
 - **新規作成**: `wiki/people/IKKI.md`, `wiki/people/ナナキ.md`
 - **更新**: `_sidebar.md`, `wiki/index.md`, `wiki/events/ウメブラ.md`, `wiki/events/連合オフ.md`, `wiki/orgs/スマコム.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — 表記訂正（SRBT＝Smash Ranking Battle Tokyo／RAIN表記と語源）
+- **更新**: `wiki/events/SRBT.md`, `wiki/people/Rain.md`, `_sidebar.md`, `wiki/index.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-19 — IKKI氏ウェブアーカイブ掘り起こし史料（2002〜2010年・全6シート）を反映
+- **取り込みソース**: `SRC-018`（スマブラ史料_大会・オフ会全履歴 2002〜2010年）
+- **更新**: `raw/urls.md`, `wiki/people/IKKI.md`, `wiki/events/関西ランキングバトル_ケツバト.md`, `wiki/culture/宅オフの系譜.md`, `wiki/years/2002.md`, `2004.md`, `2005.md`, `2006.md`, `2007.md`（※GitHub未プッシュ・待機中）
