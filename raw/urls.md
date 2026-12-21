@@ -22,5 +22,5 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-015** | 2026-12-18 | だりもこ（Darimoko）大会写真アーカイブ（2018年〜・カメラ文化の始まり） | https://darimoko.smugmug.com/ | 外部リンク（直接取得403制限） | 反映済 |
 | **SRC-016** | 2026-12-18 | アユハブログ「恋心は超グリーディ」主要4論考（勝者側決勝・JM2019意義・2019参加者限界の壁・2026スマブラ勢とコミュニティ力） | https://ayuha167.github.io/blog/2026/05/23/ （ほか3記事） | ローカル参照 | 反映済 |
 | **SRC-017** | 2026-12-18 | 初代スマコム管理人・うし氏（@ushi34123129）X連投（2023年5月28〜29日・全15本：スマコム誕生・IKKI氏依頼・So-net OpenPNE移行・6000人成長・2010年5月閉鎖経緯） | https://x.com/ushi34123129/status/1662881128884101120 （ほか14本） | ローカル参照 | 反映済 |
-| **SRC-018** | 2026-12-19 | スマブラ史料_大会・オフ会全履歴（2002〜2010年）（IKKI氏によるウェブアーカイブ掘り起こし・全6シート：全132イベント・主要大会39件・オフスレ3,134投稿・ケツバト公式） | https://docs.google.com/spreadsheets/d/1YJ57ObleaTuWcU2VjYkPHx7mUjO0SpYwCsVqU5dwB7o/edit?usp=sharing | `raw/notes/SRC-018_ikki_2002_2010.xlsx` | 反映済 |
+| **SRC-018** | 2026-12-22 | スマブラ史料_大会・オフ会全履歴（1999〜2010年）（IKKI氏によるウェブアーカイブ掘り起こし・全6シート：全156イベント・主要大会49件・宅オフ94件・KetubatoX公式） | https://docs.google.com/spreadsheets/d/1YJ57ObleaTuWcU2VjYkPHx7mUjO0SpYwCsVqU5dwB7o/edit?usp=sharing | `raw/notes/SRC-018_ikki_2002_2010.xlsx` | 反映済 |
 | **SRC-019** | 2026-12-21 | mixiとスマブラコミュニティの時代 レポート（2004〜2019年 / 17コミュニティ・529トピック・147イベント調査要約、取得・原本保管：cho氏、作成：たいら氏） | （原本非公開・cho保管） | `raw/notes/SRC-019_mixi_report_cho.pdf` | 反映済 |
