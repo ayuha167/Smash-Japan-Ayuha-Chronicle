@@ -208,3 +208,12 @@
 
 ## 2026-12-19 — README謝辞にIKKIさん・IKKIさんグループ追記＆SRC-018最新更新差分を反映
 - **更新**: `README.md`, `wiki/events/関西ランキングバトル_ケツバト.md`, `raw/urls.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-21 — 『mixiとスマブラコミュニティの時代 レポート』（cho氏取得・たいら氏作成）を反映
+- **取り込みソース**: `SRC-019`（`raw/notes/SRC-019_mixi_report_cho.pdf`、原本非公開・要約のみ収録）
+- **新規作成**: `wiki/orgs/mixi.md`（2004〜2019年の時期別・シリーズ別の動きを網羅）
+- **更新**: `raw/urls.md`, `_sidebar.md`, `wiki/index.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `README.md`（謝辞にchoさん・たいらさん追記）（※GitHub未プッシュ・待機中）
+
+## 2026-12-21 — 運営史「参加費と大会運営費の変遷」ページ新設（会場費マルサスの法則・Apex料金確認・黒字化問題史）
+- **新規作成**: `wiki/culture/参加費と大会運営費の変遷.md`
+- **更新**: `_sidebar.md`, `wiki/index.md`, `wiki/events/ウメブラ.md`（※GitHub未プッシュ・待機中）
