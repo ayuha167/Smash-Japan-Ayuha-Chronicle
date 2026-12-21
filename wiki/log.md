@@ -217,3 +217,6 @@
 ## 2026-12-21 — 運営史「参加費と大会運営費の変遷」ページ新設（会場費マルサスの法則・Apex料金確認・黒字化問題史）
 - **新規作成**: `wiki/culture/参加費と大会運営費の変遷.md`
 - **更新**: `_sidebar.md`, `wiki/index.md`, `wiki/events/ウメブラ.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-21 — 64期（DX発売前）関西・関東宅オフ交流（サムス氏証言）を追記
+- **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/years/2000.md`, `wiki/people/Captain_Jack.md`（※GitHub未プッシュ・待機中）
