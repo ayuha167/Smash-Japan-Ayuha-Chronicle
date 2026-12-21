@@ -220,3 +220,6 @@
 
 ## 2026-12-21 — 64期（DX発売前）関西・関東宅オフ交流（サムス氏証言）を追記
 - **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/years/2000.md`, `wiki/people/Captain_Jack.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-21 — cho氏証言（関東DX初期ウィンターズバトル・実況初導入／2001年プレミアムファイト森くん）を追記
+- **更新**: `wiki/years/2001.md`, `wiki/years/2002.md`, `wiki/people/9B.md`（※GitHub未プッシュ・待機中）
