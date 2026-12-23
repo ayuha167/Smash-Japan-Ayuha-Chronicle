@@ -25,3 +25,4 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-018** | 2026-12-22 | スマブラ史料_大会・オフ会全履歴（1999〜2010年）（IKKI氏によるウェブアーカイブ掘り起こし・全6シート：全156イベント・主要大会49件・宅オフ94件・KetubatoX公式） | https://docs.google.com/spreadsheets/d/1YJ57ObleaTuWcU2VjYkPHx7mUjO0SpYwCsVqU5dwB7o/edit?usp=sharing | `raw/notes/SRC-018_ikki_2002_2010.xlsx` | 反映済 |
 | **SRC-019** | 2026-12-21 | mixiとスマブラコミュニティの時代 レポート（2004〜2019年 / 17コミュニティ・529トピック・147イベント調査要約、取得・原本保管：cho氏、作成：たいら氏） | （原本非公開・cho保管） | `raw/notes/SRC-019_mixi_report_cho.pdf` | 反映済 |
 | **SRC-020** | 2026-12-24 | けろぴー・ピカービィ両氏 64〜DX期証言（2026年12月22日 IKKI氏聴き取り / AI研究会Space収録） | （ローカル収録） | `raw/notes/SRC-020_keropi_pikarby_testimony.md` | 反映済 |
+| **SRC-021** | 2026-12-24 | そんぐん氏のはてなブログ（2016〜2017年：たけら宅総当たり・第1回黒ブラ・ウメブラ22/23レポ等） | https://song1000.hatenablog.com/entry/2017/04/09/131120 | ローカル参照 | 反映済 |
