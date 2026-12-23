@@ -1,10 +1,7 @@
 - [トップ（はじめに）](/)
 - [総合索引](/wiki/index.md)
-- [更新ログ](/wiki/log.md)
-- [参照ソース台帳](/raw/urls.md)
-- [運用ルール (SCHEMA)](/SCHEMA.md)
 
-- 文化・宅オフ・運営史
+- [文化・宅オフ・運営史](/wiki/culture/index.md)
   - [キャラ窓・動画窓・コミュニティ内派閥](/wiki/culture/キャラ窓と派閥.md)
   - [地域習慣・大会文化・宅オフ文化・名物企画](/wiki/culture/コミュニティ文化と習慣.md)
   - [スマブラシリーズ代表用語](/wiki/culture/シリーズ代表用語.md)
@@ -16,7 +13,7 @@
   - [日本の社会情勢とスマブラ史](/wiki/culture/日本の社会情勢とスマブラ史.md)
   - [過去の炎上事件と教訓](/wiki/culture/過去の炎上事件と教訓.md)
 
-- 組織・メディア・サイト
+- [組織・メディア・サイト](/wiki/orgs/index.md)
   - [JackGarden](/wiki/orgs/JackGarden.md)
   - [PGR](/wiki/orgs/PGR.md)
   - [Smashlog](/wiki/orgs/Smashlog.md)
@@ -26,7 +23,7 @@
   - [一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)
   - [配信クルー](/wiki/orgs/配信クルー.md)
 
-- 大会・イベント
+- [大会・イベント](/wiki/events/index.md)
   - [64マリオスタジアム](/wiki/events/64マリオスタジアム.md)
   - [Apex](/wiki/events/Apex.md)
   - [EVO](/wiki/events/EVO.md)
@@ -48,7 +45,7 @@
   - [闘会議・超会議・EVO Japan](/wiki/events/闘会議_EVOJapan.md)
   - [闘龍門 / 闘龍門 極](/wiki/events/闘龍門.md)
 
-- 人物
+- [人物](/wiki/people/index.md)
   - [9B](/wiki/people/9B.md)
   - [Captain Jack](/wiki/people/Captain_Jack.md)
   - [IKKI](/wiki/people/IKKI.md)
@@ -73,38 +70,36 @@
   - [及川名人](/wiki/people/及川名人.md)
   - [古森霧](/wiki/people/古森霧.md)
 
-- 編年体（1999〜2026）
-  - **黎明期**
-    - [1999年](/wiki/years/1999.md)
-    - [2000年](/wiki/years/2000.md)
-  - **DX期**
-    - [2001年](/wiki/years/2001.md)
-    - [2002年](/wiki/years/2002.md)
-    - [2003年](/wiki/years/2003.md)
-    - [2004年](/wiki/years/2004.md)
-    - [2005年](/wiki/years/2005.md)
-    - [2006年](/wiki/years/2006.md)
-    - [2007年](/wiki/years/2007.md)
-  - **スマブラX期**
-    - [2008年](/wiki/years/2008.md)
-    - [2009年](/wiki/years/2009.md)
-    - [2010年](/wiki/years/2010.md)
-    - [2011年](/wiki/years/2011.md)
-    - [2012年](/wiki/years/2012.md)
-    - [2013年](/wiki/years/2013.md)
-  - **スマブラ for 3DS / Wii U 期**
-    - [2014年](/wiki/years/2014.md)
-    - [2015年](/wiki/years/2015.md)
-    - [2016年](/wiki/years/2016.md)
-    - [2017年](/wiki/years/2017.md)
-  - **スマブラSP 開幕〜コロナ禍**
-    - [2018年](/wiki/years/2018.md)
-    - [2019年](/wiki/years/2019.md)
-    - [2020年](/wiki/years/2020.md)
-    - [2021年](/wiki/years/2021.md)
-  - **ポストコロナ・現代**
-    - [2022年](/wiki/years/2022.md)
-    - [2023年](/wiki/years/2023.md)
-    - [2024年](/wiki/years/2024.md)
-    - [2025年](/wiki/years/2025.md)
-    - [2026年](/wiki/years/2026.md)
+- [編年体（1999〜2026）](/wiki/years/index.md)
+  - [1999年](/wiki/years/1999.md)
+  - [2000年](/wiki/years/2000.md)
+  - [2001年](/wiki/years/2001.md)
+  - [2002年](/wiki/years/2002.md)
+  - [2003年](/wiki/years/2003.md)
+  - [2004年](/wiki/years/2004.md)
+  - [2005年](/wiki/years/2005.md)
+  - [2006年](/wiki/years/2006.md)
+  - [2007年](/wiki/years/2007.md)
+  - [2008年](/wiki/years/2008.md)
+  - [2009年](/wiki/years/2009.md)
+  - [2010年](/wiki/years/2010.md)
+  - [2011年](/wiki/years/2011.md)
+  - [2012年](/wiki/years/2012.md)
+  - [2013年](/wiki/years/2013.md)
+  - [2014年](/wiki/years/2014.md)
+  - [2015年](/wiki/years/2015.md)
+  - [2016年](/wiki/years/2016.md)
+  - [2017年](/wiki/years/2017.md)
+  - [2018年](/wiki/years/2018.md)
+  - [2019年](/wiki/years/2019.md)
+  - [2020年](/wiki/years/2020.md)
+  - [2021年](/wiki/years/2021.md)
+  - [2022年](/wiki/years/2022.md)
+  - [2023年](/wiki/years/2023.md)
+  - [2024年](/wiki/years/2024.md)
+  - [2025年](/wiki/years/2025.md)
+  - [2026年](/wiki/years/2026.md)
+
+- [参照ソース台帳](/raw/urls.md)
+- [運用ルール (SCHEMA)](/SCHEMA.md)
+- [更新ログ](/wiki/log.md)
