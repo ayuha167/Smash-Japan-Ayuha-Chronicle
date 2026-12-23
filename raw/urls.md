@@ -24,3 +24,4 @@ Wikiに反映した（または今後反映予定の）Web記事・動画・ロ�
 | **SRC-017** | 2026-12-18 | 初代スマコム管理人・うし氏（@ushi34123129）X連投（2023年5月28〜29日・全15本：スマコム誕生・IKKI氏依頼・So-net OpenPNE移行・6000人成長・2010年5月閉鎖経緯） | https://x.com/ushi34123129/status/1662881128884101120 （ほか14本） | ローカル参照 | 反映済 |
 | **SRC-018** | 2026-12-22 | スマブラ史料_大会・オフ会全履歴（1999〜2010年）（IKKI氏によるウェブアーカイブ掘り起こし・全6シート：全156イベント・主要大会49件・宅オフ94件・KetubatoX公式） | https://docs.google.com/spreadsheets/d/1YJ57ObleaTuWcU2VjYkPHx7mUjO0SpYwCsVqU5dwB7o/edit?usp=sharing | `raw/notes/SRC-018_ikki_2002_2010.xlsx` | 反映済 |
 | **SRC-019** | 2026-12-21 | mixiとスマブラコミュニティの時代 レポート（2004〜2019年 / 17コミュニティ・529トピック・147イベント調査要約、取得・原本保管：cho氏、作成：たいら氏） | （原本非公開・cho保管） | `raw/notes/SRC-019_mixi_report_cho.pdf` | 反映済 |
+| **SRC-020** | 2026-12-24 | けろぴー・ピカービィ両氏 64〜DX期証言（2026年12月22日 IKKI氏聴き取り / AI研究会Space収録） | （ローカル収録） | `raw/notes/SRC-020_keropi_pikarby_testimony.md` | 反映済 |

@@ -245,3 +245,13 @@
 
 ## 2026-12-22 — 大会運営ツール「Tio / Tio Pro」（Apex 2012/2013・SRBT 2012）を追記
 - **更新**: `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/events/SRBT.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-22 — ルール史に日米ステージルール差異（X期3ステ vs Starter/Counterpick〜Wii U期不一致）を追記
+- **更新**: `wiki/culture/大会運営ツールとルール変遷.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-22 — Bo1〜Bo5変遷・ウメブラ予選ダブルエリミ化（あばだんご氏意見）・SP期日米ステージ接近を追記
+- **更新**: `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/years/2010.md`, `2012.md`, `2017.md`, `2019.md`, `2020.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-24 — けろぴー・ピカービィ両氏 64〜DX期証言（IKKI氏聴き取り / SRC-020）を反映＆謝辞追記
+- **取り込みソース**: `SRC-020`（`raw/notes/SRC-020_keropi_pikarby_testimony.md`）
+- **更新**: `raw/urls.md`, `README.md`（謝辞にけろぴーさん・ピカービィさん追記）, `wiki/culture/宅オフの系譜.md`（四街道組・ドリキャス接続・XMS/スマブラ部・ウナージュ西船橋移住・二つ名持ち強豪等）, `wiki/events/連合オフ.md`（サンダース氏主催の第1回連オフ起源・東西初対面等）（※GitHub未プッシュ・待機中）
