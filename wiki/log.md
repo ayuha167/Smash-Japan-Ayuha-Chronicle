@@ -288,3 +288,18 @@
 - **取り込みソース**: `SRC-022`（米国スマブラドキュメンタリー URL保存）
 - **新規作成**: `wiki/culture/日本勢の海外遠征史.md`
 - **更新**: `raw/urls.md`, `_sidebar.md`, `wiki/index.md`, `wiki/culture/index.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-26 — Apex2010ブルードコール・Apex2012日本勢最強＆ダブルスMK禁止・2014年SKTAR 3（9B優勝＆賞金返還）・Civil War TTS比較を追記
+- **更新**: `wiki/culture/日本勢の海外遠征史.md`, `wiki/people/9B.md`, `wiki/years/2010.md`, `2012.md`, `2014.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-26 — MLG補足・Apex2010遠征メンバー/動画/Subway・日本発祥「崖捕まり回数制限」・Apex2012「OCEAN Moment」＆2011.md重複削除を反映
+- **更新**: `wiki/culture/日本勢の海外遠征史.md`, `wiki/years/2010.md`, `2011.md`, `2012.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-26 — 格ゲー移行・厭戦気分、RAIN宅→SRBT、平和島勢＆とき◯荘（MOV・犬千代）、Apex2013(Dan Salvato)・Apex2015ホテル崩壊、ウメブラFAT 2Day・闘会議GP舞台裏を追記
+- **更新**: `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本勢の海外遠征史.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/ウメブラ.md`, `wiki/years/2013.md`, `2014.md`, `2015.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-26 — スプラトゥーン1発売の衝撃・Genesis3(らないvsZeRo)・2017年SGC(パク・セジュン/Brood優勝)・Frostbite2017(Vayseth/つー)を追記
+- **更新**: `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/culture/日本勢の海外遠征史.md`, `wiki/years/2015.md`, `2016.md`, `2017.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-26 — ウメブラFINAL 400万赤字・令和トーナメント設立経緯・2019大江戸温泉2on2・2022 SWT中止・2023アメリカeスポーツの冬（TSM/FTX）を追記
+- **更新**: `wiki/years/2018.md`, `2019.md`, `2022.md`, `2023.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`（※GitHub未プッシュ・待機中）
