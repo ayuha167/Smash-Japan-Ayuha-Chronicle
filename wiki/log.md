@@ -320,4 +320,13 @@
 - **更新**: `wiki/orgs/配信クルー.md`（※GitHub未プッシュ・待機中）
 
 ## 2026-12-26 — SHIGにゆい（yui）氏・なまーた氏公式用語導入を追記＆2023年にスマクラ（EGS vs SHIG）を追記
-- **更新**: `wiki/orgs/配信クルー.md`, `wiki/years/2023.md`（※GitHub未プッシュ・待機中）
+- **更新**: `wiki/orgs/配信クルー.md`, `wiki/years/2023.md`
+
+## 2026-12-31 — パペピア氏証言（くまオフ×DX合同大会・32〜48人＝大規模感・2006-2007関東DX空白期・パペピア宅/カイト宅・関西遠征）を反映＆謝辞追記
+- **更新**: `README.md`, `wiki/people/パペピア.md`, `wiki/people/Rain.md`, `wiki/culture/宅オフの系譜.md`, `wiki/culture/参加費と大会運営費の変遷.md`, `wiki/years/2005.md`, `2006.md`, `2007.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-31 — パペピア氏証言（2008年2月スプリングバトル32人・年末プレヌマ/ヌマブラ96人1分申請レース・関東3大宅オフ勢力：RAIN宅/さざめ宅/鶯谷勢）を反映
+- **更新**: `wiki/years/2008.md`, `wiki/events/ヌマブラ.md`, `wiki/culture/宅オフの系譜.md`, `wiki/people/Rain.md`（※GitHub未プッシュ・待機中）
+
+## 2026-12-31 — 2008年DX残留勢力・公式大会への期待と諦観（ナナキ氏/パペピア氏談）・さざめ氏「外からの関東大会復活」構図を追記
+- **更新**: `wiki/years/2008.md`, `wiki/events/ヌマブラ.md`（※GitHub未プッシュ・待機中）
