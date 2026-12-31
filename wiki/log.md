@@ -346,3 +346,13 @@
 
 ## 2026-12-31 — トップページ・編年体索引に「スマ歴史」（けいんさん制作のカレンダー型スマブラ歴史サイト）へのリンクを追加
 - **更新**: `README.md`, `wiki/years/index.md`
+
+## 2026-12-31 — EVO 2013 / 2014 の日本DX勢遠征メンバー（Kounotori・シーク・ソバメシ・Flash・Gucci・Kei等）を追記＆パペピア氏・くま氏「Pokedex250」チャット交流へ訂正
+- **更新**: `wiki/culture/日本勢の海外遠征史.md`, `wiki/years/2013.md`, `wiki/years/2014.md`, `wiki/events/EVO.md`, `wiki/people/パペピア.md`, `wiki/years/2005.md`
+
+## 2026-12-31 — 単独ページ「任天堂と競技シーンの関わり」を新設
+- **新規作成**: `wiki/culture/任天堂と競技シーンの関わり.md`（1999マリオスタジアム〜MLG取り消し〜EVO2013騒動〜EVO2014/E3/2014公式2on2/Apex2015公認〜闘会議GP・実況ガイドライン〜Smashlog/スマつく終了・SWT騒動〜2023大会ガイドライン）
+- **索引・サイドバー更新**: `_sidebar.md`, `wiki/index.md`, `wiki/culture/index.md`
+
+## 2026-12-31 — 後光氏証言（愛媛てつや宅オフ・広島30名宅オフ・熊本遠征・DX後期関東「数万円黒字」炎上＆X初期パペピア/エル黒字容認論・2007上京＆下井草勢）・新スマコム登録人数3,800人・RAIN宅2008〜2012を反映・謝辞追記
+- **更新**: `README.md`, `wiki/culture/宅オフの系譜.md`, `wiki/culture/参加費と大会運営費の変遷.md`, `wiki/orgs/スマコム.md`, `wiki/years/2004.md`, `wiki/years/2006.md`
