@@ -342,4 +342,7 @@
 
 ## 2026-12-31 — SEO対応のため VitePress + GitHub Actions（1ページ1HTML・sitemap.xml・robots.txt・OGP）構成を構築
 - **新規作成**: `.vitepress/config.mts`, `.github/workflows/deploy.yml`, `public/robots.txt`, `public/favicon.png`, `package.json`, `package-lock.json`
-- **更新**: `.gitignore`, `SCHEMA.md`（ローカルビルド成功・`sitemap.xml` / 全ページHTML生成を確認済み）（※GitHub未プッシュ・待機中）
+- **更新**: `.gitignore`, `SCHEMA.md`（ローカルビルド成功・`sitemap.xml` / 全ページHTML生成を確認済み）
+
+## 2026-12-31 — トップページ・編年体索引に「スマ歴史」（けいんさん制作のカレンダー型スマブラ歴史サイト）へのリンクを追加
+- **更新**: `README.md`, `wiki/years/index.md`

@@ -2,6 +2,8 @@
 
 [総合索引](/wiki/index.md)
 
+> **関連アーカイブ**: カレンダー形式でスマブラの歴史を振り返れる **[スマ歴史](https://sumarekishi.kbg-knt.workers.dev/entrance)**（制作：[けいん](https://x.com/keineet)さん）もあわせてご覧ください。
+
 ## 黎明期（初代64）
 - [1999年](/wiki/years/1999.md)
 - [2000年](/wiki/years/2000.md)
