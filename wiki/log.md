@@ -358,7 +358,10 @@
 - **更新**: `README.md`, `wiki/culture/宅オフの系譜.md`, `wiki/culture/参加費と大会運営費の変遷.md`, `wiki/orgs/スマコム.md`, `wiki/years/2004.md`, `wiki/years/2006.md`
 
 ## 2026-12-31 — 後光氏追補（ポケモン勢との初期接点：しゃわ・サンダース〔現：コト〕／2002年しゃわ宅宿泊・STG／フォビィ宅64残留／00年代他ゲー移行＆DX前半「待ち・投げ連NG」紳士文化）を反映
-- **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/years/2001.md`
+- **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — 「日本のランキング・シード・キャラランク史」にJPR(haruki)/JJPR(jak)/SPSP(とさかず)、優先枠→ナナキ氏ポイント制→haruki氏厳密化、コロナ以降のjak/P-/DIO/しょーぐん＆YONシードを追記
+- **更新**: `wiki/culture/日本のランキングとシード.md`, `wiki/years/2001.md`
 
 ## 2027-01-01 — 新スマコムDX勢含む注記・2014年Twitter移行＆Vine流行/衰退・SHIG同時視聴者数推移（X 100弱→ウメブラ8 4,000→SP 2万超＋コロナ前後3〜5倍インフレ注記）を追記
 - **更新**: `wiki/orgs/スマコム.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/orgs/配信クルー.md`, `wiki/years/2014.md`
@@ -393,3 +396,6 @@
 
 ## 2027-01-01 — 「宅オフ」ページの重複項目統合＆「日本の社会情勢」JeSU発足による競技プレイ違和感払拭・2014年同時観戦＆一斉ツイート文化・iPhone普及に伴うSNS/YouTube拡大を追記
 - **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — 「日本のランキング・シード・キャラランク史」にJPR(haruki)/JJPR(jak)/SPSP(とさかず)、優先枠→ナナキ氏ポイント制→haruki氏厳密化、コロナ以降のjak/P-/DIO/しょーぐん＆YONシードを追記
+- **更新**: `wiki/culture/日本のランキングとシード.md`
