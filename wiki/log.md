@@ -361,7 +361,19 @@
 - **更新**: `wiki/culture/宅オフの系譜.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
 
 ## 2027-01-01 — 「日本のランキング・シード・キャラランク史」にJPR(haruki)/JJPR(jak)/SPSP(とさかず)、優先枠→ナナキ氏ポイント制→haruki氏厳密化、コロナ以降のjak/P-/DIO/しょーぐん＆YONシードを追記
-- **更新**: `wiki/culture/日本のランキングとシード.md`, `wiki/years/2001.md`
+- **更新**: `wiki/culture/日本のランキングとシード.md`
+
+## 2027-01-01 — 『スマブラ4』期の歴史的位置づけ（2027年以降に繋がる現代インフラ整備期）を編年体・運営史・社会情勢へ追記
+- **更新**: `wiki/years/2014.md`, `wiki/years/index.md`, `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — SmashWiki 9選手分析（2014〜2019年国内代表大会・平日大会/学祭・2GG/Dubai/Stunfest遠征・闘会議/EVO Japan意義・KVO→KGP継承・JPR URL）を編年体・遠征史・イベントページへ反映
+- **更新**: `wiki/years/2014.md`〜`2019.md`, `wiki/culture/日本勢の海外遠征史.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/culture/日本のランキングとシード.md`
+
+## 2027-01-01 — 「過去の炎上事件と教訓」に米国DXプレイヤー Hax 氏の追放ムーブメントと教訓（DX勢である旨の注意書き付き・エビデンス確認済み）を追記
+- **更新**: `wiki/culture/過去の炎上事件と教訓.md`
+
+## 2027-01-01 — 「#BanSteve」騒動（2022 Gimvitational発端→2023 PMLG・米17州BAN・世界ランク集計・日本の「多数決は危険です」・収束）をルール変遷・2022/2023編年体へ追記
+- **更新**: `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/years/2022.md`, `wiki/years/2023.md`, `wiki/years/2001.md`
 
 ## 2027-01-01 — 新スマコムDX勢含む注記・2014年Twitter移行＆Vine流行/衰退・SHIG同時視聴者数推移（X 100弱→ウメブラ8 4,000→SP 2万超＋コロナ前後3〜5倍インフレ注記）を追記
 - **更新**: `wiki/orgs/スマコム.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/orgs/配信クルー.md`, `wiki/years/2014.md`
@@ -399,3 +411,15 @@
 
 ## 2027-01-01 — 「日本のランキング・シード・キャラランク史」にJPR(haruki)/JJPR(jak)/SPSP(とさかず)、優先枠→ナナキ氏ポイント制→haruki氏厳密化、コロナ以降のjak/P-/DIO/しょーぐん＆YONシードを追記
 - **更新**: `wiki/culture/日本のランキングとシード.md`
+
+## 2027-01-01 — 『スマブラ4』期の歴史的位置づけ（2027年以降に繋がる現代インフラ整備期）を編年体・運営史・社会情勢へ追記
+- **更新**: `wiki/years/2014.md`, `wiki/years/index.md`, `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — SmashWiki 9選手分析（2014〜2019年国内代表大会・平日大会/学祭・2GG/Dubai/Stunfest遠征・闘会議/EVO Japan意義・KVO→KGP継承・JPR URL）を編年体・遠征史・イベントページへ反映
+- **更新**: `wiki/years/2014.md`〜`2019.md`, `wiki/culture/日本勢の海外遠征史.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/culture/日本のランキングとシード.md`
+
+## 2027-01-01 — 「過去の炎上事件と教訓」に米国DXプレイヤー Hax 氏の追放ムーブメントと教訓（DX勢である旨の注意書き付き・エビデンス確認済み）を追記
+- **更新**: `wiki/culture/過去の炎上事件と教訓.md`
+
+## 2027-01-01 — 「#BanSteve」騒動（2022 Gimvitational発端→2023 PMLG・米17州BAN・世界ランク集計・日本の「多数決は危険です」・収束）をルール変遷・2022/2023編年体へ追記
+- **更新**: `wiki/culture/大会運営ツールとルール変遷.md`, `wiki/years/2022.md`, `wiki/years/2023.md`
