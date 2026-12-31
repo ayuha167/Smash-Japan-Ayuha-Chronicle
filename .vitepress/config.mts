@@ -72,6 +72,21 @@ export default withMermaid(
     },
 
     head: [
+      [
+        'script',
+        {
+          async: '',
+          src: 'https://www.googletagmanager.com/gtag/js?id=G-EXZVRKSJXM',
+        },
+      ],
+      [
+        'script',
+        {},
+        `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-EXZVRKSJXM');`,
+      ],
       ['link', { rel: 'icon', type: 'image/png', href: '/Smash-Japan-Ayuha-Chronicle/favicon.png' }],
       ['meta', { property: 'og:type', content: 'website' }],
       ['meta', { property: 'og:site_name', content: 'Smash Japan Ayuha Chronicle' }],
