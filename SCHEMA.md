@@ -33,8 +33,10 @@
 Smash Japan History/
 ├── README.md              # Webランディングページ（トップ）
 ├── SCHEMA.md              # 本ファイル（ハーネス定義）
-├── index.html             # Docsify Web Wiki 本体
-├── _sidebar.md            # Web Wiki 左サイドバー（wiki/index.md と同期）
+├── .vitepress/config.mts  # VitePress 設定（SEO・sitemap・Mermaid・_sidebar.md自動読込）
+├── .github/workflows/     # GitHub Actions による GitHub Pages 自動ビルド＆デプロイ
+├── public/robots.txt      # 検索エンジン向け robots.txt
+├── _sidebar.md            # Web Wiki 左サイドバー（wiki/index.md と同期、VitePressが自動読込）
 ├── .gitignore             # raw/articles/, raw/videos/, raw/notes/ を公開除外
 ├── raw/                   # 一次ソース保管庫（原本はローカルのみ）
 │   ├── urls.md            # 情報元URL台帳（公開対象）

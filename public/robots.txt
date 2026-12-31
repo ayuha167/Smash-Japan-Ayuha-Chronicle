@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayuha167.github.io/Smash-Japan-Ayuha-Chronicle/sitemap.xml

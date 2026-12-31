@@ -1,0 +1,28 @@
+{
+  "name": "smash-japan-history",
+  "version": "1.0.0",
+  "description": "> **日本における『大乱闘スマッシュブラザーズ』競技シーンの歴史を、編年体（年次・月次）と紀伝体（人物・大会・組織・文化）の両軸で記録・編纂するオープンアーカイブ。**   > **最終更新：2026年12月**",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayuha167/Smash-Japan-Ayuha-Chronicle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ayuha167/Smash-Japan-Ayuha-Chronicle/issues"
+  },
+  "homepage": "https://github.com/ayuha167/Smash-Japan-Ayuha-Chronicle#readme",
+  "devDependencies": {
+    "mermaid": "^11.17.2",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}

@@ -338,4 +338,8 @@
 - **更新**: `wiki/years/1999.md`〜`2026.md`（`追加記録`・`詳細追記`・`ウェブアーカイブ掘り起こし史料`等のソース別見出しを全廃し、`月次タイムライン`＋テーマ別セクション＋`出典・ソース`へ統合）
 
 ## 2026-12-31 — パペピア氏・skpk氏証言（2008年スプリングバトル決勝プロジェクター直視→第1回ヌマブラでのスプリッター分離改善＆ビデオデッキ録画）を追記
-- **更新**: `wiki/years/2008.md`, `wiki/culture/大会運営ツールとルール変遷.md`（※GitHub未プッシュ・待機中）
+- **更新**: `wiki/years/2008.md`, `wiki/culture/大会運営ツールとルール変遷.md`
+
+## 2026-12-31 — SEO対応のため VitePress + GitHub Actions（1ページ1HTML・sitemap.xml・robots.txt・OGP）構成を構築
+- **新規作成**: `.vitepress/config.mts`, `.github/workflows/deploy.yml`, `public/robots.txt`, `public/favicon.png`, `package.json`, `package-lock.json`
+- **更新**: `.gitignore`, `SCHEMA.md`（ローカルビルド成功・`sitemap.xml` / 全ページHTML生成を確認済み）（※GitHub未プッシュ・待機中）
