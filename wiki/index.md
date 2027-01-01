@@ -45,7 +45,21 @@
 
 ---
 
-## 2. 紀伝体：大会・イベント（events/）
+## 2. 紀伝体：文化・宅オフ・運営史（culture/）
+- [大会運営・ルールの変遷](/wiki/culture/大会運営ツールとルール変遷.md)
+- [大会運営費用の変遷](/wiki/culture/参加費と大会運営費の変遷.md)
+- [任天堂と競技シーンの関わり（公認・ガイドライン・摩擦の歴史）](/wiki/culture/任天堂と競技シーンの関わり.md)
+- [日本勢の海外遠征史（2002年〜現代）](/wiki/culture/日本勢の海外遠征史.md)
+- [宅オフ](/wiki/culture/宅オフの系譜.md)
+- [日本の社会情勢とスマブラ史](/wiki/culture/日本の社会情勢とスマブラ史.md)
+- [日本のランキング・シード・キャラランク史](/wiki/culture/日本のランキングとシード.md)
+- [スマブラX期のオンライン・ニコニコ文化（2008〜2013年頃）](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)
+- [文化・ミーム](/wiki/culture/コミュニティ文化と習慣.md)
+- [過去の炎上事件と教訓](/wiki/culture/過去の炎上事件と教訓.md)
+
+---
+
+## 3. 紀伝体：大会・イベント（events/）
 - [64マリオスタジアム](/wiki/events/64マリオスタジアム.md)
 - [Apex](/wiki/events/Apex.md)
 - [EVO（Evolution Championship Series）](/wiki/events/EVO.md)
@@ -69,7 +83,7 @@
 
 ---
 
-## 3. 紀伝体：人物（people/）
+## 4. 紀伝体：人物（people/）
 - [9B（九尾 / Kyubi）](/wiki/people/9B.md)
 - [Captain Jack（キャプテンジャック）](/wiki/people/Captain_Jack.md)
 - [IKKI](/wiki/people/IKKI.md)
@@ -96,26 +110,9 @@
 
 ---
 
-## 4. 紀伝体：組織・メディア・サイト（orgs/）
-- [JackGarden（ジャックガーデン）](/wiki/orgs/JackGarden.md)
-- [PGR（Panda Global Rankings）v1〜v5](/wiki/orgs/PGR.md)
+## 5. 紀伝体：組織・メディア・サイト（orgs/）
 - [Smashlog（スマッシュログ）](/wiki/orgs/Smashlog.md)
 - [mixiとスマブラコミュニティの時代（2004〜2019年）](/wiki/orgs/mixi.md)
 - [スマコム（旧スマコム・新スマコム）](/wiki/orgs/スマコム.md)
-- [黎明期の攻略・動画サイト（XMS / SBG / 頂 / スマブラ部）](/wiki/orgs/スマブラーズガーデン.md)
-- [一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)
+- [黎明期の攻略・動画サイト（XMS / SBG / 頂 / スマブラ部 / JackGarden）](/wiki/orgs/スマブラーズガーデン.md)
 - [配信クルー（SHIG ほか）](/wiki/orgs/配信クルー.md)
-
----
-
-## 5. 紀伝体：文化・宅オフ・運営史（culture/）
-- [大会運営・ルールの変遷](/wiki/culture/大会運営ツールとルール変遷.md)
-- [大会運営費用の変遷](/wiki/culture/参加費と大会運営費の変遷.md)
-- [任天堂と競技シーンの関わり（公認・ガイドライン・摩擦の歴史）](/wiki/culture/任天堂と競技シーンの関わり.md)
-- [日本勢の海外遠征史（2002年〜現代）](/wiki/culture/日本勢の海外遠征史.md)
-- [宅オフ](/wiki/culture/宅オフの系譜.md)
-- [日本の社会情勢とスマブラ史](/wiki/culture/日本の社会情勢とスマブラ史.md)
-- [日本のランキング・シード・キャラランク史](/wiki/culture/日本のランキングとシード.md)
-- [スマブラX期のオンライン・ニコニコ文化（2008〜2013年頃）](/wiki/culture/スマブラX期のオンラインとニコニコ文化.md)
-- [文化・ミーム](/wiki/culture/コミュニティ文化と習慣.md)
-- [過去の炎上事件と教訓](/wiki/culture/過去の炎上事件と教訓.md)

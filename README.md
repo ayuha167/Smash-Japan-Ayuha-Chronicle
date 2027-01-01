@@ -27,8 +27,8 @@
 - **[1999年](/wiki/years/1999.md)** — 初代64発売、『64マリオスタジアム』と及川名人、宅オフの萌芽
 - **[2001年](/wiki/years/2001.md)〜[2005年](/wiki/years/2005.md)** — DX期、熱海「[連合オフ](/wiki/events/連合オフ.md)」、[知のXMS・技のSBG](/wiki/orgs/スマブラーズガーデン.md)、Ken初来日「[Jack Garden Tournament](/wiki/events/Jack_Garden_Tournament.md)」
 - **[2008年](/wiki/years/2008.md)〜[2012年](/wiki/years/2012.md)** — 『スマブラX』とオンライン対戦、[スマコム](/wiki/orgs/スマコム.md)、[ヌマブラ](/wiki/events/ヌマブラ.md)、[ケツバト](/wiki/events/関西ランキングバトル_ケツバト.md)、[Apex](/wiki/events/Apex.md) 2010〜2012、[SRT](/wiki/events/Sun_Rise_Tournament.md)
-- **[2014年](/wiki/years/2014.md)〜[2017年](/wiki/years/2017.md)** — [SHIG](/wiki/orgs/配信クルー.md)設立、[ウメブラ](/wiki/events/ウメブラ.md)開始、第二スマコム閉鎖→Twitter進出、[PGR](/wiki/orgs/PGR.md)世界ランク誕生、ウメブラJapan Major 2017
-- **[2018年](/wiki/years/2018.md)〜[2020年](/wiki/years/2020.md)** — 『スマブラSP』開幕、[Smashlog](/wiki/orgs/Smashlog.md)、[令和トーナメント](/wiki/orgs/令和トーナメント.md)設立、コロナ禍と[篝火](/wiki/events/篝火.md)誕生
+- **[2014年](/wiki/years/2014.md)〜[2017年](/wiki/years/2017.md)** — [SHIG](/wiki/orgs/配信クルー.md)設立、[ウメブラ](/wiki/events/ウメブラ.md)開始、第二スマコム閉鎖→Twitter進出、[PGR](/wiki/culture/日本のランキングとシード.md)世界ランク誕生、ウメブラJapan Major 2017
+- **[2018年](/wiki/years/2018.md)〜[2020年](/wiki/years/2020.md)** — 『スマブラSP』開幕、[Smashlog](/wiki/orgs/Smashlog.md)、令和トーナメント設立、コロナ禍と[篝火](/wiki/events/篝火.md)誕生
 - **[2022年](/wiki/years/2022.md)〜[2026年](/wiki/years/2026.md)** — ウメブラ復活・10周年、あcola世界1位、篝火#10、任天堂個別許諾体制、SP13
 
 ### テーマ別に読む（紀伝体・文化）

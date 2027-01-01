@@ -14,13 +14,10 @@
   - [過去の炎上事件と教訓](/wiki/culture/過去の炎上事件と教訓.md)
 
 - [組織・メディア・サイト](/wiki/orgs/index.md)
-  - [JackGarden](/wiki/orgs/JackGarden.md)
-  - [PGR](/wiki/orgs/PGR.md)
   - [Smashlog](/wiki/orgs/Smashlog.md)
   - [mixi](/wiki/orgs/mixi.md)
   - [スマコム](/wiki/orgs/スマコム.md)
   - [黎明期の攻略・動画サイト](/wiki/orgs/スマブラーズガーデン.md)
-  - [一般社団法人 令和トーナメント](/wiki/orgs/令和トーナメント.md)
   - [配信クルー](/wiki/orgs/配信クルー.md)
 
 - [大会・イベント](/wiki/events/index.md)
