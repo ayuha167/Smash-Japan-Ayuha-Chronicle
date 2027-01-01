@@ -397,7 +397,16 @@
 - **更新**: `wiki/years/2021.md`〜`2026.md`, `wiki/culture/日本勢の海外遠征史.md`
 
 ## 2027-01-01 — 2021〜2026年編年体の整理（個人作業・事務メモ削除、2021年大会展開、2024年ファミ通ウメブラSP10記事URL追加、2026年篝火15幕張メッセ開催＆スマメイト閉幕、総合索引・各年H1見出し刷新＆ニコ生2008年末表記統一）
-- **更新**: `wiki/years/2021.md`〜`2026.md`, `wiki/index.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/years/2001.md`
+- **更新**: `wiki/years/2021.md`〜`2026.md`, `wiki/index.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — 2020〜2021年スマバトSP13〜22継続開催＆コロナ禍特有の関東→関西遠征への風当たり（個人名非記載）・2020年Frostbite希望/VOYAGE背景追記＆時期不詳メモ削除・2011年/2012年の時期不詳項目を該当月（3月・11月・8月SRT）へ合流
+- **更新**: `wiki/years/2011.md`, `wiki/years/2012.md`, `wiki/years/2020.md`, `wiki/years/2021.md`
+
+## 2027-01-01 — SmashWiki 5選手分析（2008〜2012年X期：2010年ケツバト→スマバトX移行、2011年SumabatoX FES、2012年Pioスマ/スマバトX/カリスマX）＆2012年SRT詳述（PiO小展示ホール初開催・AskWolf乱戦優勝・Mew2King無連絡来日と宅オフ行脚）を反映
+- **更新**: `wiki/years/2010.md`, `wiki/years/2011.md`, `wiki/years/2012.md`
+
+## 2027-01-01 — 「地方大会の躍進」改題・全国ブロック大会（HST/TSC/ヒロスマ/修羅ブラ/北ブラ/静ブラ/うどんスマ/沖スマ等）拡充＆「賽（SAI）」をEVO Japanページへ移動、2014/2015編年体へ同期
+- **更新**: `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/index.md`, `wiki/index.md`, `wiki/years/2014.md`, `wiki/years/2015.md`, `wiki/years/2001.md`
 
 ## 2027-01-01 — 新スマコムDX勢含む注記・2014年Twitter移行＆Vine流行/衰退・SHIG同時視聴者数推移（X 100弱→ウメブラ8 4,000→SP 2万超＋コロナ前後3〜5倍インフレ注記）を追記
 - **更新**: `wiki/orgs/スマコム.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/orgs/配信クルー.md`, `wiki/years/2014.md`
@@ -471,3 +480,12 @@
 
 ## 2027-01-01 — 2021〜2026年編年体の整理（個人作業・事務メモ削除、2021年大会展開、2024年ファミ通ウメブラSP10記事URL追加、2026年篝火15幕張メッセ開催＆スマメイト閉幕、総合索引・各年H1見出し刷新＆ニコ生2008年末表記統一）
 - **更新**: `wiki/years/2021.md`〜`2026.md`, `wiki/index.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`
+
+## 2027-01-01 — 2020〜2021年スマバトSP13〜22継続開催＆コロナ禍特有の関東→関西遠征への風当たり（個人名非記載）・2020年Frostbite希望/VOYAGE背景追記＆時期不詳メモ削除・2011年/2012年の時期不詳項目を該当月（3月・11月・8月SRT）へ合流
+- **更新**: `wiki/years/2011.md`, `wiki/years/2012.md`, `wiki/years/2020.md`, `wiki/years/2021.md`
+
+## 2027-01-01 — SmashWiki 5選手分析（2008〜2012年X期：2010年ケツバト→スマバトX移行、2011年SumabatoX FES、2012年Pioスマ/スマバトX/カリスマX）＆2012年SRT詳述（PiO小展示ホール初開催・AskWolf乱戦優勝・Mew2King無連絡来日と宅オフ行脚）を反映
+- **更新**: `wiki/years/2010.md`, `wiki/years/2011.md`, `wiki/years/2012.md`
+
+## 2027-01-01 — 「地方大会の躍進」改題・全国ブロック大会（HST/TSC/ヒロスマ/修羅ブラ/北ブラ/静ブラ/うどんスマ/沖スマ等）拡充＆「賽（SAI）」をEVO Japanページへ移動、2014/2015編年体へ同期
+- **更新**: `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/index.md`, `wiki/index.md`, `wiki/years/2014.md`, `wiki/years/2015.md`

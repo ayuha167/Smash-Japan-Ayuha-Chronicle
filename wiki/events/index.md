@@ -15,7 +15,7 @@
 - [スマバト](/wiki/events/スマバト.md)
 - [タミスマ・スマメイト](/wiki/events/タミスマ_スマメイト.md)
 - [ヌマブラ・プレヌマ](/wiki/events/ヌマブラ.md)
-- [地方大会の躍進（修羅ブラ・ヒロスマ・賽 ほか）](/wiki/events/地方大会_修羅ブラ_ヒロスマ.md)
+- [地方大会の躍進](/wiki/events/地方大会_修羅ブラ_ヒロスマ.md)
 - [篝火（Kagaribi）](/wiki/events/篝火.md)
 - [西武撃](/wiki/events/西武撃.md)
 - [連合オフ（Japan United Smash Festa Round-Robin）](/wiki/events/連合オフ.md)
