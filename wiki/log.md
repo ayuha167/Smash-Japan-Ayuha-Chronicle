@@ -406,7 +406,10 @@
 - **更新**: `wiki/years/2010.md`, `wiki/years/2011.md`, `wiki/years/2012.md`
 
 ## 2027-01-01 — 「地方大会の躍進」改題・全国ブロック大会（HST/TSC/ヒロスマ/修羅ブラ/北ブラ/静ブラ/うどんスマ/沖スマ等）拡充＆「賽（SAI）」をEVO Japanページへ移動、2014/2015編年体へ同期
-- **更新**: `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/index.md`, `wiki/index.md`, `wiki/years/2014.md`, `wiki/years/2015.md`, `wiki/years/2001.md`
+- **更新**: `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/index.md`, `wiki/index.md`, `wiki/years/2014.md`, `wiki/years/2015.md`
+
+## 2027-01-01 — 2019年ウメブラSP4〜SP7詳細（ブルードパックン・SP5伝説GF・SP6クロ優勝＆日清全賞品・SP7ザクレイLosers Run/観戦枠100人完売の衝撃/VGBC会場間違い）を追記
+- **更新**: `wiki/years/2019.md`, `wiki/years/2001.md`
 
 ## 2027-01-01 — 新スマコムDX勢含む注記・2014年Twitter移行＆Vine流行/衰退・SHIG同時視聴者数推移（X 100弱→ウメブラ8 4,000→SP 2万超＋コロナ前後3〜5倍インフレ注記）を追記
 - **更新**: `wiki/orgs/スマコム.md`, `wiki/culture/日本の社会情勢とスマブラ史.md`, `wiki/orgs/配信クルー.md`, `wiki/years/2014.md`
@@ -489,3 +492,6 @@
 
 ## 2027-01-01 — 「地方大会の躍進」改題・全国ブロック大会（HST/TSC/ヒロスマ/修羅ブラ/北ブラ/静ブラ/うどんスマ/沖スマ等）拡充＆「賽（SAI）」をEVO Japanページへ移動、2014/2015編年体へ同期
 - **更新**: `wiki/events/地方大会_修羅ブラ_ヒロスマ.md`, `wiki/events/闘会議_EVOJapan.md`, `wiki/events/index.md`, `wiki/index.md`, `wiki/years/2014.md`, `wiki/years/2015.md`
+
+## 2027-01-01 — 2019年ウメブラSP4〜SP7詳細（ブルードパックン・SP5伝説GF・SP6クロ優勝＆日清全賞品・SP7ザクレイLosers Run/観戦枠100人完売の衝撃/VGBC会場間違い）を追記
+- **更新**: `wiki/years/2019.md`
